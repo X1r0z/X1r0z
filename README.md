@@ -9,7 +9,3 @@ Focus on Web Security and AI Security
 Graduated from NJUPT
 
 CTF player at [X1cT34m](https://ctf.njupt.edu.cn/) and [Nu1L Team](https://www.nu1l.com/)
-
-Blog: [exp10it.io](https://exp10it.io)
-
-Email: [i@exp10it.io](mailto:i@exp10it.io)
